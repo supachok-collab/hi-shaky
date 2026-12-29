@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>HI SHAKY</title><meta name="robots" content="noindex"><meta name="theme-color" content="#0873B9">
+<meta name="apple-mobile-web-app-title" content="HI SHAKY">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="apple-touch-icon" sizes="167x167" href="icon-167.png"><link rel="apple-touch-icon" sizes="152x152" href="icon-152.png"><link rel="apple-touch-icon" sizes="120x120" href="icon-120.png">
+<link rel="icon" sizes="192x192" href="icon-192.png"><link rel="icon" sizes="512x512" href="icon-512.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;600;700&display=swap">
+<style>*{box-sizing:border-box}body{margin:0;background:#fff;color:#2B2F36;font:17px/1.55 Prompt,Tahoma,sans-serif;text-align:center}main{max-width:440px;margin:auto;padding:calc(20px + env(safe-area-inset-top)) 22px 40px}.l{height:54px}.s{height:220px;display:block;margin:16px auto 10px}h1{margin:0;color:#0873B9;font-size:34px;line-height:1.2}p{margin:6px 0 18px;color:#55595F}a.b{display:block;background:#0873B9;color:#fff;font-weight:600;font-size:19px;padding:15px;border-radius:12px;text-decoration:none}h2{font-size:19px;margin:30px 0 8px;text-align:left}ol{text-align:left;margin:0;padding-left:24px}li{margin:7px 0}.w{color:#B3141C}</style></head>
+<body><main><img class="l" src="stdx.webp" alt="ST Deluxe Tour"><img class="s" src="shaky.webp" alt="ชักกี้"><h1><img src="hi-shaky.webp" alt="HI SHAKY" style="width:270px;display:block;margin:auto"></h1><p id="m">เช็คอินเข้าทำงาน ST Deluxe Tour</p>
+<a class="b" id="go" href="#">เปิด HI SHAKY</a>
+<div id="how"><h2 id="h"></h2><ol id="o"></ol></div></main>
+<script>
+/* ใส่ลิงก์ /exec ของ HI SHAKY หลัง Deploy ที่บรรทัดนี้บรรทัดเดียว */
+var APP='';
+(function(){
+  var g=document.getElementById('go'),u=navigator.userAgent,ios=/iPhone|iPad/.test(u),line=/Line\//i.test(u),$=function(i){return document.getElementById(i)};
+  if(APP)g.href=APP;else{g.removeAttribute('href');g.style.opacity=.5;$('m').textContent='กำลังเตรียมระบบ เปิดใช้เร็ว ๆ นี้'}
+  if(line&&!/openExternalBrowser/.test(location.search))location.replace(location.pathname+'?openExternalBrowser=1');
+  $('h').textContent='ใส่ไอคอนไว้หน้าจอมือถือ';
+  $('o').innerHTML=(ios?['เปิดหน้านี้ใน Safari','กดปุ่มแชร์ แล้วเลือก "เพิ่มไปยังหน้าจอโฮม"','กด "เพิ่ม"']:['เปิดหน้านี้ใน Chrome','กดจุดสามจุดมุมขวาบน แล้วเลือก "เพิ่มลงในหน้าจอหลัก"','กด "เพิ่ม"']).concat('ครั้งแรกให้เข้าด้วยอีเมล @stdeluxe.com').map(function(x){return '<li>'+x+'</li>'}).join('');
+  if((navigator.standalone||matchMedia('(display-mode: standalone)').matches)&&APP){$('how').style.display='none';setTimeout(function(){location.href=APP},900)}
+})();
+</script></body></html>
